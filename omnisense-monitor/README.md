@@ -2,6 +2,8 @@
 
 [▶ Открыть интерактивную демонстрацию](https://oleynikova-marina.github.io/finance-it-portfolio/omnisense-monitor/)
 
+[Презентация OmniSense Monitor (PDF)](OmniSense-Monitor.pdf)
+
 ## Описание проекта
 
 OmniSense Monitor — мобильная система оперативного финансового контроля, предназначенная для руководителей малого и среднего бизнеса.
