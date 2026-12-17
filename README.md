@@ -74,6 +74,8 @@
 
 **Статус:** рабочий прототип и автономная демонстрационная версия на синтетических данных. Интеграции и финансовая модель продолжают развиваться.
 
+[▶ Открыть интерактивную демонстрацию](https://oleynikova-marina.github.io/finance-it-portfolio/omnisense-monitor/)
+
 [Описание проекта и архитектура](omnisense-monitor/).
 
 <img src="omnisense-monitor/screenshot.png" alt="OmniSense Monitor" width="360">
