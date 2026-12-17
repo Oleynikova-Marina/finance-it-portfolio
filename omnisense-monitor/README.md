@@ -1,5 +1,7 @@
 # 03. OmniSense Monitor — монитор ликвидности
 
+[▶ Открыть интерактивную демонстрацию](https://oleynikova-marina.github.io/finance-it-portfolio/omnisense-monitor/)
+
 ## Описание проекта
 
 OmniSense Monitor — мобильная система оперативного финансового контроля, предназначенная для руководителей малого и среднего бизнеса.
