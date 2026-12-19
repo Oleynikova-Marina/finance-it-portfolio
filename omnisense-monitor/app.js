@@ -35,3 +35,26 @@ function transact(c,kind,amount){let n=Math.max(0,amount);if(kind==='receipt'){n
 data=data.map(initialize);
 function refresh(){step++;for(const c of data){transact(c,'supplier',(c.i+1)*20);transact(c,'receipt',(c.i+1)*30);}stamp();render();}
 document.querySelector('#refresh').addEventListener('click',refresh);stamp();render();
+
+/* Yandex Metrika: anonymous demo interaction goals. */
+function trackDemoGoal(goal){
+  try {
+    if(typeof window.ym==='function') window.ym(115197585,'reachGoal',goal);
+  } catch (_) { /* Analytics must not interrupt the demo. */ }
+}
+const metricGoals=['detail_money','detail_payments','detail_gap','detail_suppliers','detail_buyers','detail_ens','detail_fts'];
+document.querySelector('#companies').addEventListener('click',e=>{
+  const button=e.target.closest('button[data-i][data-j]');
+  if(!button || button.getAttribute('aria-expanded')==='true') return;
+  const goal=metricGoals[Number(button.dataset.j)];
+  if(goal){trackDemoGoal('detail_open');trackDemoGoal(goal);}
+},true);
+document.querySelector('#companies').addEventListener('click',e=>{
+  const button=e.target.closest('button[data-alert]');
+  if(button && button.getAttribute('aria-expanded')!=='true') trackDemoGoal('alerts_expand');
+},true);
+document.querySelector('#refresh').addEventListener('click',()=>trackDemoGoal('demo_refresh'));
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a[href]');
+  if(link && link.href==='https://t.me/Marina_Oleynikova') trackDemoGoal('telegram_click');
+},true);
